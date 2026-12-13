@@ -34,7 +34,7 @@ For å kunne foreta endringer i Spalten må du være medlem av AzureAD-gruppen t
 
 ### Utvikle lokalt
 
-1. Installer prosjektet - `pnpm install`
+1. Installer prosjektet - `pnpm install`, og pre-commit-hooken - `pnpm run install-precommit-hooks`
 2. Opprett en lokal miljøfil (`.env.local`) og sett følgende variabel `SANITY_STUDIO_DATASET=local-development`.
 3. Kjør Spalten lokalt - `pnpm run dev`
 
