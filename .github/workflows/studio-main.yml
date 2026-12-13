@@ -13,9 +13,6 @@ on:
       - main
   workflow_dispatch:
 
-env:
-  IMAGE: ghcr.io/${{ github.repository }}:${{ github.sha }}
-
 jobs:
   build-and-deploy:
     name: Bygg og test
