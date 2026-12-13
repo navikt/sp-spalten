@@ -11,7 +11,7 @@ export default defineMigration({
     documentTypes: ['varsel'],
 
     migrate: {
-        document(doc, context) {
+        document(doc) {
             const varsel = doc as VarselDocument;
             if (varsel.varselkode && typeof varsel.varselkode === 'object' && 'current' in varsel.varselkode) {
                 return [at('varselkode', set(String(varsel.varselkode.current)))];
